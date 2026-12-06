@@ -82,6 +82,16 @@ Implement a bounded blocking queue with batch atomic operations and strict FIFO 
 
 **Emphasis:** synchronization using locks and condition variables, fairness, and head-of-line blocking
 
+---
+
+### Assignment 4: Fiber-level Mutex & Condition Variables
+
+Build a mutex (with direct hand-off and a first-class `lock_evt` event for `Select.select`) and condition variables on top of a unicore cooperative fiber runtime, then derive a counting semaphore and a reusable N-party barrier from them, tested with manual classic-problem tests and QCheck-STM.
+
+**Emphasis:** blocking synchronization from first principles, lock hand-off, atomic release-and-wait, signal vs. broadcast, and CML-style selective communication
+
+---
+
 
 ## Evaluation Scheme
 

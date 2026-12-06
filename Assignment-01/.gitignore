@@ -30,3 +30,6 @@ autograder/*.txt
 .*.swo
 *.bak
 .DS_Store
+
+# Build output
+_build/
